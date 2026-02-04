@@ -1,0 +1,14 @@
+*.exe
+*.dll
+*.ocx
+*.log
+*.tmp
+*.bak
+*.obj
+*.pdb
+*.ilk
+*.aps
+*.ncb
+*.suo
+*.user
+*.cache

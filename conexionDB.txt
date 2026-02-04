@@ -1,0 +1,1 @@
+Provider=SQLOLEDB.1;Password=sis1042;Persist Security Info=True;User ID=sa;Initial Catalog=CCalzadoSportTime;Data Source=DESKTOP-4FC7PVV

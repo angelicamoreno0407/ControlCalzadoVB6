@@ -1,0 +1,13 @@
+DE = 0, 0, 0, 0, C, 22, 29, 1493, 992, C
+frmAvances = 67, 35, 1059, 313, Z, 56, 152, 886, 506, C
+VariablesGlobales = -48, 36, 739, 492, 
+FuncionesGlobales = -223, 54, 769, 332, 
+frmAcceso = 52, 58, 757, 414, , 66, 87, 771, 443, C
+frmSesiones = 44, 58, 772, 414, , 22, 29, 727, 385, C
+frmContraseña = 176, 232, 1262, 871, , 110, 145, 815, 501, C
+frmConsultaAvances = 132, 174, 837, 530, , 0, 0, 705, 356, C
+frmDetallesLote = 0, 0, 0, 0, C, 44, 58, 749, 414, C
+frmAyudaCatalogos = 0, 0, 0, 0, C, 0, 0, 1181, 639, C
+frmConsultaAvancesInventario = 44, 58, 1130, 697, , 22, 29, 1203, 668, C
+arInventarioAvancesDetallado = 0, 0, 0, 0, C, 176, 232, 1542, 895, C
+arInventarioAvances = 0, 0, 0, 0, C, 198, 261, 1564, 924, C

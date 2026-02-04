@@ -1,0 +1,11 @@
+DE = 88, 116, 750, 472, C, 22, 29, 914, 593, C
+frmAvances = -22, 45, 970, 388, Z, -200, 124, 788, 478, C
+VariablesGlobales = -48, 36, 739, 492, 
+FuncionesGlobales = -223, 54, 769, 332, 
+frmSelEmpresa = 0, 0, 0, 0, C, 88, 116, 811, 472, C
+Class1 = 44, 58, 942, 375, 
+frmAcceso = 44, 58, 706, 414, , 22, 29, 684, 385, C
+frmSesiones = 88, 116, 933, 433, , 66, 87, 728, 443, C
+frmContraseña = 0, 0, 0, 0, C, 88, 116, 758, 472, C
+frmConsultaAvances = 66, 87, 771, 443, , 44, 58, 749, 414, C
+frmDetallesLote = 0, 0, 0, 0, C, 22, 29, 750, 385, C

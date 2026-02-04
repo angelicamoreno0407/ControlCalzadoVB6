@@ -1,0 +1,12 @@
+Consideraciones para CotrolCalzado
+
+
+Kardex de MP
+
+10/09/2019
+-- Par consultas considerar todos los registros de EncKardexMP sin importar los estatus
+-- Al hacer una devolución de MP, se cancela el el registro en EncKardexMP y en EncNCProv
+
+
+
+
